@@ -13,6 +13,7 @@
 * Compiler for C/C++: [Open Watcom C/C++ 1.9](http://www.openwatcom.org/download.php) or [Open Watcom C/C++ 2.0](https://sourceforge.net/projects/openwatcom/files/current-build/)
 * Compiler for Assembler (decide which to use):
   * Borland Turbo Assembler 5 (sadly, you have to find it yourself)
+  * Open Watcom Assembler (WASM)
   * [YASM](http://yasm.tortall.net/Download.html) has TASM-like frontend
   * Microsoft Macro Assembler (4-5-6?)
 
